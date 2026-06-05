@@ -1,8 +1,15 @@
 # Ignore everything at root by default (protects personal job-application files)
 /*
-# Allow only public website files
+
+# Allow only the public website files
 !/.gitignore
 !/index.html
 !/styles.css
 !/script.js
 !/profile.jpg
+
+# English version folder (whitelist its two files only)
+!/en/
+/en/*
+!/en/index.html
+!/en/script.js

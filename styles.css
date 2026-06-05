@@ -387,3 +387,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); background: var(-
     .stat-cell:last-child { border-bottom: none; }
     .contact-text-panel { padding: 34px 26px; }
 }
+
+/* Language switch (KO/EN) */
+.lang-switch { border: 1px solid var(--border-strong); padding: 6px 13px; border-radius: 999px; font-size: .8rem; font-weight: 600; color: var(--text-soft); }
+.lang-switch:hover { border-color: var(--primary); color: var(--primary); }

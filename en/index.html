@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyeonmyeong Oh, Ph.D. | Portfolio</title>
+    <meta name="description" content="Hyeonmyeong Oh, Ph.D. — UNIST Energy & Chemical Engineering. Catalysts for waste upcycling, low-voltage hydrogen production, and ML-assisted process optimization.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hyeonmyeong Oh, Ph.D. | Portfolio">
+    <meta property="og:description" content="Portfolio of Dr. Hyeonmyeong Oh — catalysts for waste plastic & biomass upcycling and low-carbon hydrogen production.">
+    <meta property="og:url" content="https://ohjjam.github.io/portfolio/en/">
+    <link rel="alternate" hreflang="ko" href="https://ohjjam.github.io/portfolio/">
+    <link rel="alternate" hreflang="en" href="https://ohjjam.github.io/portfolio/en/">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS Style -->
+    <link rel="stylesheet" href="../styles.css?v=20260605c">
+</head>
+<body>
+    <!-- Subtle Background Canvas -->
+    <canvas id="physics-canvas"></canvas>
+
+    <!-- Header Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">HM.OH</span>
+                <span class="logo-divider">//</span>
+                <span class="logo-sub">Energy &amp; Chemical R&amp;D</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#highlights" class="nav-link">Research</a>
+                <a href="#publications" class="nav-link">Publications</a>
+                <a href="#timeline" class="nav-link">Projects</a>
+                <a href="../" class="nav-link lang-switch" aria-label="Korean">KO</a>
+                <a href="#contact" class="nav-link btn-contact">Contact</a>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu-btn" aria-label="menu">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="tagline">
+                    <span class="tag-pulse"></span>
+                    <span>POSTDOCTORAL RESEARCHER · UNIST</span>
+                </div>
+                <h1 class="hero-title">
+                    Hyeonmyeong Oh, <span class="text-gradient">Ph.D.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    I design catalytic and electrochemical systems that convert waste plastics and biomass into
+                    high-value chemicals and clean hydrogen. Recently, I integrate machine learning to accelerate
+                    catalyst discovery and process optimization.
+                </p>
+                <div class="hero-actions">
+                    <a href="#highlights" class="btn btn-primary">
+                        <span>Explore Research</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#publications" class="btn btn-secondary">
+                        <span>Publications</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Research Focus Snapshot Card -->
+            <div class="hero-panel">
+                <div class="panel-card">
+                    <div class="panel-head">
+                        <div class="panel-title">
+                            <i data-lucide="atom" class="icon-small"></i>
+                            <span>Research Focus</span>
+                        </div>
+                        <span class="panel-tag">UNIST · InnoCORE</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="focus-item">
+                            <div class="focus-ic ic-blue"><i data-lucide="recycle"></i></div>
+                            <div>
+                                <h4>Sustainable Valorization</h4>
+                                <p>Recovering high-value chemicals via oxidative depolymerization of waste plastics &amp; biomass</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="focus-ic ic-teal"><i data-lucide="zap"></i></div>
+                            <div>
+                                <h4>Low-Carbon Hydrogen</h4>
+                                <p>Low-voltage, low-cost hydrogen by replacing the OER with waste oxidation</p>
+                            </div>
+                        </div>
+                        <div class="focus-item">
+                            <div class="focus-ic ic-violet"><i data-lucide="cpu"></i></div>
+                            <div>
+                                <h4>Flow &amp; Data Engineering</h4>
+                                <p>Modular continuous-flow reactors + ML-driven catalyst &amp; process optimization</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel-stats">
+                        <div class="stat-cell"><b>5</b><span>Published papers</span></div>
+                        <div class="stat-cell"><b>6</b><span>Patents</span></div>
+                        <div class="stat-cell"><b>8</b><span>Conference talks</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title text-center">Researcher <span class="text-gradient">Profile</span></h2>
+            <p class="section-subtitle text-center">Electrochemistry · Catalysis · Modular Flow Engineering · ML-assisted R&amp;D</p>
+
+            <div class="about-grid">
+                <!-- Profile Summary Card -->
+                <div class="profile-card glass-card scroll-reveal">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-img-container">
+                            <img src="../profile.jpg" alt="Hyeonmyeong Oh" class="profile-avatar-img">
+                            <div class="avatar-ring"></div>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Hyeonmyeong Oh, Ph.D. <span class="profile-en">오현명</span></h3>
+                        <p class="profile-role">Postdoctoral Researcher (InnoCORE Fellow)</p>
+                        <p class="profile-inst">School of Energy &amp; Chemical Engineering, UNIST</p>
+                        <hr class="card-divider">
+                        <ul class="profile-details">
+                            <li><i data-lucide="mail"></i> <a href="mailto:hm0339@unist.ac.kr">hm0339@unist.ac.kr</a></li>
+                            <li><i data-lucide="phone"></i> <a href="tel:+821073378594">+82) 10-7337-8594</a></li>
+                            <li><i data-lucide="map-pin"></i> Ulsan, Republic of Korea</li>
+                            <li><i data-lucide="badge-check"></i> <a href="https://orcid.org/0009-0004-6448-2712" target="_blank" rel="noopener">ORCID 0009-0004-6448-2712</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bio Card -->
+                <div class="bio-card glass-card scroll-reveal">
+                    <div class="card-header">
+                        <i data-lucide="user" class="icon-accent"></i>
+                        <h4>About Me</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            I completed my B.S. (2018) and integrated M.S.&ndash;Ph.D. (2024, advisor: Prof. Jungki Ryu) in the
+                            School of Energy &amp; Chemical Engineering at UNIST, and I am currently a postdoctoral researcher
+                            (<strong>InnoCORE Fellow</strong>) at the Intelligent Hydrogen Technology Innovation Research Center.
+                        </p>
+                        <p>
+                            My core expertise spans <strong>electrochemical analysis, redox catalyst design, and modular flow
+                            engineering</strong>. I recover high-value chemicals by upcycling waste plastics (PET, PVC) and biomass
+                            (lignin), and develop low-voltage hydrogen systems that replace the conventional oxygen evolution
+                            reaction with waste oxidation. Recently, I have been integrating machine-learning data into these
+                            processes to shorten catalyst discovery and optimization cycles.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education Card -->
+                <div class="edu-card glass-card scroll-reveal">
+                    <div class="card-header">
+                        <i data-lucide="graduation-cap" class="icon-accent"></i>
+                        <h4>Education</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="timeline-item-compact">
+                            <div class="timeline-dot-compact"></div>
+                            <div class="timeline-content-compact">
+                                <span class="time">Mar 2018 – Aug 2024</span>
+                                <h5>M.S.–Ph.D. in Energy &amp; Chemical Engineering</h5>
+                                <p class="text-muted">UNIST (Ulsan National Institute of Science &amp; Technology)</p>
+                                <p class="dissertation"><strong>Dissertation:</strong> Advanced Catalytic Systems for Sustainable Valorization of Waste Materials into Hydrogen and Functional Chemicals</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item-compact">
+                            <div class="timeline-dot-compact"></div>
+                            <div class="timeline-content-compact">
+                                <span class="time">Mar 2013 – Feb 2018</span>
+                                <h5>B.S. in Chemical Engineering</h5>
+                                <p class="text-muted">UNIST</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="skills-section scroll-reveal">
+                <h3 class="subsection-title">Technical Skills &amp; Expertise</h3>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card">
+                        <h5><i data-lucide="activity"></i> Electrochemical Analysis</h5>
+                        <div class="skill-tags">
+                            <span>Potentiostat</span>
+                            <span>Cyclic Voltammetry (CV)</span>
+                            <span>Linear Sweep Voltammetry (LSV)</span>
+                            <span>EIS</span>
+                            <span>Chronoamperometry (CA)</span>
+                            <span>Chronopotentiometry (CP)</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h5><i data-lucide="microscope"></i> Material Characterization</h5>
+                        <div class="skill-tags">
+                            <span>SEM / TEM / EDS</span>
+                            <span>XRD (Jade)</span>
+                            <span>XPS</span>
+                            <span>EXAFS (Athena)</span>
+                            <span>UV-Vis / FT-IR / Raman</span>
+                            <span>GC / GC-MS / LC / NMR</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h5><i data-lucide="flask-conical"></i> Synthesis &amp; Fabrication</h5>
+                        <div class="skill-tags">
+                            <span>Hydrothermal Synthesis</span>
+                            <span>Electrodeposition</span>
+                            <span>Spin Coating</span>
+                            <span>Doctor Blading</span>
+                            <span>Ball Milling / Hot Press</span>
+                            <span>Sputtering / Freeze-drying</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h5><i data-lucide="cpu"></i> Process &amp; Data Engineering</h5>
+                        <div class="skill-tags">
+                            <span>Modular Continuous-Flow Reactor Design</span>
+                            <span>Catalyst Performance Optimization</span>
+                            <span>Machine Learning (ML) Data Analysis</span>
+                            <span>CFD (basic)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Highlights Section -->
+    <section class="missions" id="highlights">
+        <div class="container">
+            <h2 class="section-title text-center">Research <span class="text-gradient">Highlights</span></h2>
+            <p class="section-subtitle text-center">Selected first-author work — from catalyst design to continuous processing and integrated cells</p>
+
+            <div class="missions-container">
+                <!-- Highlight 1 -->
+                <div class="mission-block glass-card scroll-reveal">
+                    <div class="mission-meta">
+                        <span class="mission-num">HIGHLIGHT 01</span>
+                        <span class="mission-badge badge-blue">ACS Catalysis · 2020</span>
+                    </div>
+                    <div class="mission-grid">
+                        <div class="mission-info-panel">
+                            <h3>Phosphomolybdic Acid (PMA) as a Biomass-Oxidation Catalyst &amp; Alternative Electron Source</h3>
+                            <p class="mission-summary">
+                                Using phosphomolybdic acid as a redox catalyst and electron mediator, biomass and lignin are
+                                oxidatively depolymerized while electrons are extracted at just <strong>0.95 V (vs RHE)</strong> —
+                                far below water oxidation (~1.23 V) — recovering high-value aromatics and producing hydrogen at low energy.
+                            </p>
+                            <div class="mission-stats">
+                                <div class="stat-box">
+                                    <div class="stat-value">0.95 V</div>
+                                    <div class="stat-label">Electron extraction (vs RHE)</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-value">Biomass → H₂</div>
+                                    <div class="stat-label">Oxidation + H₂ production</div>
+                                </div>
+                            </div>
+                            <a href="https://doi.org/10.1021/acscatal.9b04099" target="_blank" rel="noopener" class="mission-doi">
+                                <i data-lucide="external-link"></i> ACS Catalysis 2020, 10, 2060–2068
+                            </a>
+                        </div>
+                        <div class="mission-visual-panel">
+                            <div class="mission-figure ic-blue-bg">
+                                <i data-lucide="beaker"></i>
+                                <span>PMA Redox Mediator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight 2 -->
+                <div class="mission-block glass-card scroll-reveal">
+                    <div class="mission-meta">
+                        <span class="mission-num">HIGHLIGHT 02</span>
+                        <span class="mission-badge badge-green">Advanced Science · 2022</span>
+                    </div>
+                    <div class="mission-grid">
+                        <div class="mission-info-panel">
+                            <h3>Modular Flow Reactor — Continuous Lignin Valorization &amp; Low-Voltage Hydrogen</h3>
+                            <p class="mission-summary">
+                                Depolymerization, byproduct separation, catalyst regeneration, and hydrogen production are each
+                                modularized and integrated into a single continuous-flow line. Beyond the scale limits of batch
+                                processing, lignin valorization and low-voltage hydrogen production run continuously without interruption.
+                            </p>
+                            <div class="mission-stats">
+                                <div class="stat-box">
+                                    <div class="stat-value">Serial Flow</div>
+                                    <div class="stat-label">Reaction–separation–regeneration integrated</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-value">Low-Voltage</div>
+                                    <div class="stat-label">Continuous hydrogen production</div>
+                                </div>
+                            </div>
+                            <a href="https://doi.org/10.1002/advs.202204170" target="_blank" rel="noopener" class="mission-doi">
+                                <i data-lucide="external-link"></i> Advanced Science 2022, 9, 2204170
+                            </a>
+                        </div>
+                        <div class="mission-visual-panel">
+                            <div class="mission-figure ic-green-bg">
+                                <i data-lucide="git-merge"></i>
+                                <span>Modular Continuous Flow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlight 3 -->
+                <div class="mission-block glass-card scroll-reveal">
+                    <div class="mission-meta">
+                        <span class="mission-num">HIGHLIGHT 03</span>
+                        <span class="mission-badge badge-violet">Green Chemistry · 2026</span>
+                    </div>
+                    <div class="mission-grid">
+                        <div class="mission-info-panel">
+                            <h3>Multifunctional POM Catalyst — Mild PET Hydrolysis &amp; Electrochemical Energy Recovery</h3>
+                            <p class="mission-summary">
+                                Exploiting the multifunctionality of polyoxometalates (POM), waste PET is hydrolyzed under mild
+                                conditions (<strong>100 °C</strong>) into high-purity TPA and EG; EG is oxidized to formic acid
+                                (~85% selectivity) while storing electrons. The stored electrons drive hydrogen production
+                                (125 mA cm⁻², 1.2 V) or electricity generation (12.5 mW cm⁻², 0.05 V), and techno-economic analysis
+                                shows cost competitiveness against virgin material.
+                            </p>
+                            <div class="mission-stats">
+                                <div class="stat-box">
+                                    <div class="stat-value">100 °C</div>
+                                    <div class="stat-label">Mild PET depolymerization</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-value">~85%</div>
+                                    <div class="stat-label">EG → formic acid selectivity</div>
+                                </div>
+                            </div>
+                            <a href="https://doi.org/10.1039/D5GC04677G" target="_blank" rel="noopener" class="mission-doi">
+                                <i data-lucide="external-link"></i> Green Chemistry 2026, 28, 3573–3583
+                            </a>
+                        </div>
+                        <div class="mission-visual-panel">
+                            <div class="mission-figure ic-violet-bg">
+                                <i data-lucide="layers"></i>
+                                <span>Multifunctional POM Cell</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications & Patents Section -->
+    <section class="publications" id="publications">
+        <div class="container">
+            <h2 class="section-title text-center">Publications &amp; <span class="text-gradient">Patents</span></h2>
+            <p class="section-subtitle text-center">Peer-reviewed papers and registered patents</p>
+
+            <div class="search-filter-wrapper glass-card">
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="pub-search" placeholder="Search by title, author, or journal...">
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="first">First / Corresponding</button>
+                    <button class="filter-tab" data-filter="co">Co-Authored</button>
+                    <button class="filter-tab" data-filter="patent">Patents</button>
+                </div>
+            </div>
+
+            <div class="publications-list" id="pub-list-container"></div>
+        </div>
+    </section>
+
+    <!-- Project Timeline Section -->
+    <section class="timeline-section" id="timeline">
+        <div class="container">
+            <h2 class="section-title text-center">Project <span class="text-gradient">Experience</span></h2>
+            <p class="section-subtitle text-center">National and industry research projects</p>
+
+            <div class="timeline">
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2025.08 – Present</span>
+                            <span class="timeline-tag tag-blue">National Strategic</span>
+                        </div>
+                        <h3>AI-Driven Energy Innovation (InnoCORE)</h3>
+                        <p class="timeline-desc">Building datasets and applying machine learning for next-generation hydrogen production — a national strategic program for training AI-converged science &amp; technology talent.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2021.03 – 2026.02</span>
+                            <span class="timeline-tag tag-green">Electrode Control</span>
+                        </div>
+                        <h3>Electrode Wetting Control</h3>
+                        <p class="timeline-desc">Developing electrode-surface wetting control to enhance gas-involving multiphasic electrochemical reactions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2022.03 – 2024.12</span>
+                            <span class="timeline-tag tag-violet">Biorefinery</span>
+                        </div>
+                        <h3>Lignin-First Biorefinery Technology</h3>
+                        <p class="timeline-desc">Developing fundamental processes based on a lignin-first approach to maximize renewable-carbon utilization in wood biomass.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2022 – 2023</span>
+                            <span class="timeline-tag tag-amber">CO₂ Conversion</span>
+                        </div>
+                        <h3>Biomimetic CO₂ Conversion</h3>
+                        <p class="timeline-desc">A biomimetic solar protein-biosynthesis system based on seawater CO₂ capture and conversion via membrane contactors.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2021.05 – 2022.12</span>
+                            <span class="timeline-tag tag-green">Green Hydrogen</span>
+                        </div>
+                        <h3>Green Hydrogen Production</h3>
+                        <p class="timeline-desc">A high-efficiency hydrogen production and separation system using non-toxic organic photoelectrodes and biomass.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2021</span>
+                            <span class="timeline-tag tag-blue">Seawater H₂</span>
+                        </div>
+                        <h3>Seawater-based Hydrogen Production</h3>
+                        <p class="timeline-desc">An energy-storage and hydrogen-production system using seawater, with high-efficiency Co-based OER catalysts.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2020.03 – 2021.02</span>
+                            <span class="timeline-tag tag-amber">NOx / Bio-Waste</span>
+                        </div>
+                        <h3>Simultaneous NOx &amp; Bio-Waste Removal</h3>
+                        <p class="timeline-desc">An electrochemical system for simultaneous removal of NOx and bio-waste.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">2018.03 – 2022.01</span>
+                            <span class="timeline-tag tag-muted">Lignin</span>
+                        </div>
+                        <h3>Selective Lignin Depolymerization</h3>
+                        <p class="timeline-desc">Fundamental technology to selectively depolymerize lignin via bio·chemical fusion, producing functional aromatic monomers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conferences & Awards -->
+    <section class="extras" id="extras">
+        <div class="container">
+            <div class="extras-grid">
+                <div class="extras-col scroll-reveal">
+                    <h3 class="subsection-title"><i data-lucide="presentation"></i> Conference Presentations</h3>
+                    <ul class="conf-list" id="conf-list"></ul>
+                </div>
+                <div class="extras-col scroll-reveal">
+                    <h3 class="subsection-title"><i data-lucide="award"></i> Honors &amp; Awards</h3>
+                    <div class="award-card glass-card">
+                        <i data-lucide="trophy" class="icon-accent"></i>
+                        <div>
+                            <h5>Encouragement Award</h5>
+                            <p class="text-muted">Social Problem Solving Startup Idea Competition, SK hynix · 2021</p>
+                        </div>
+                    </div>
+                    <div class="award-card glass-card">
+                        <i data-lucide="rocket" class="icon-accent"></i>
+                        <div>
+                            <h5>Selected as Prospective Startup</h5>
+                            <p class="text-muted">K-H₂ New Technology Grand Challenge, Ulsan Center for Creative Economy &amp; Innovation · 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-card glass-card scroll-reveal">
+                <div class="contact-grid">
+                    <div class="contact-text-panel">
+                        <h2>Let's Collaborate</h2>
+                        <p>
+                            Catalysts for waste upcycling, low-carbon hydrogen, modular continuous processes, and ML-driven
+                            process optimization — I welcome collaboration and hiring inquiries.
+                        </p>
+                        <div class="contact-links">
+                            <a href="mailto:hm0339@unist.ac.kr" class="contact-link-item">
+                                <i data-lucide="mail"></i>
+                                <span>hm0339@unist.ac.kr</span>
+                            </a>
+                            <a href="tel:+821073378594" class="contact-link-item">
+                                <i data-lucide="phone"></i>
+                                <span>+82) 10-7337-8594</span>
+                            </a>
+                            <a href="https://orcid.org/0009-0004-6448-2712" target="_blank" rel="noopener" class="contact-link-item">
+                                <i data-lucide="badge-check"></i>
+                                <span>ORCID 0009-0004-6448-2712</span>
+                            </a>
+                            <a href="https://github.com/Ohjjam" target="_blank" rel="noopener" class="contact-link-item">
+                                <i data-lucide="github"></i>
+                                <span>github.com/Ohjjam</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-cta-panel">
+                        <div class="cta-inner">
+                            <i data-lucide="send" class="cta-icon"></i>
+                            <h3>Reach out by email</h3>
+                            <p>The fastest way to get a response.</p>
+                            <a href="mailto:hm0339@unist.ac.kr?subject=Collaboration%20Inquiry" class="btn btn-primary btn-block">
+                                <span>Send an Email</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content text-center">
+            <p>© 2026 Hyeonmyeong Oh (오현명). All rights reserved.</p>
+            <p class="footer-note text-muted">UNIST · School of Energy &amp; Chemical Engineering</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=20260605c"></script>
+</body>
+</html>
