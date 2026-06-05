@@ -42,9 +42,9 @@ window.addEventListener('mouseup', () => {
 
 // Theme colors per node type (light theme)
 const TYPE_COLORS = {
-    catalyst: { fill: 'rgba(124, 58, 237, 0.07)', stroke: 'rgba(124, 58, 237, 0.45)' },
-    reactant: { fill: 'rgba(37, 99, 235, 0.07)',  stroke: 'rgba(37, 99, 235, 0.42)' },
-    product:  { fill: 'rgba(13, 148, 136, 0.07)', stroke: 'rgba(13, 148, 136, 0.45)' }
+    input:  { fill: 'rgba(37, 99, 235, 0.08)',  stroke: 'rgba(37, 99, 235, 0.45)' },
+    method: { fill: 'rgba(124, 58, 237, 0.08)', stroke: 'rgba(124, 58, 237, 0.48)' },
+    goal:   { fill: 'rgba(13, 148, 136, 0.08)', stroke: 'rgba(13, 148, 136, 0.48)' }
 };
 
 class Node {
@@ -52,7 +52,8 @@ class Node {
         this.x = x; this.y = y;
         this.vx = (Math.random() - 0.5) * 1.2;
         this.vy = (Math.random() - 0.5) * 1.2;
-        this.radius = label.length * 4 + 12;
+        ctx.font = "600 13px 'Outfit', 'Noto Sans KR', sans-serif";
+        this.radius = Math.max(26, Math.min(48, ctx.measureText(label).width / 2 + 17));
         this.label = label;
         this.type = type;
         this.pinned = false;
@@ -80,7 +81,7 @@ class Node {
         if (this.y > height - this.radius) { this.y = height - this.radius; this.vy *= -0.8; }
     }
     draw() {
-        const c = TYPE_COLORS[this.type] || TYPE_COLORS.reactant;
+        const c = TYPE_COLORS[this.type] || TYPE_COLORS.input;
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
         ctx.fillStyle = c.fill;
@@ -89,7 +90,7 @@ class Node {
         ctx.fill();
         ctx.stroke();
         ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
-        ctx.font = `600 ${this.radius * 0.34 + 3}px 'Outfit', sans-serif`;
+        ctx.font = "600 13px 'Outfit', 'Noto Sans KR', sans-serif";
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(this.label, this.x, this.y);
@@ -120,34 +121,38 @@ class Link {
 
 const nodes = [];
 const links = [];
-const labels = [
-    { text: 'PMA', type: 'catalyst' },
-    { text: 'POM', type: 'catalyst' },
-    { text: 'Lignin', type: 'reactant' },
-    { text: 'PET', type: 'reactant' },
-    { text: 'PVC', type: 'reactant' },
-    { text: 'Biomass', type: 'reactant' },
-    { text: 'H₂', type: 'product' },
-    { text: 'Formic Acid', type: 'product' },
-    { text: 'TPA', type: 'product' },
-    { text: 'Vanillin', type: 'product' }
+const concepts = [
+    { text: 'Biomass',  type: 'input'  },
+    { text: 'Plastic',  type: 'input'  },
+    { text: 'Catalyst', type: 'method' },
+    { text: 'POM',      type: 'method' },
+    { text: 'Photo',    type: 'method' },
+    { text: '전기화학',  type: 'method' },
+    { text: 'H₂',       type: 'goal'   },
+    { text: 'Recycle',  type: 'goal'   },
+    { text: '탄소중립',  type: 'goal'   }
 ];
-labels.forEach((label) => {
-    const rx = Math.random() * (width - 200) + 100;
-    const ry = Math.random() * (height - 200) + 100;
-    nodes.push(new Node(rx, ry, label.text, label.type));
+const nodeByName = {};
+concepts.forEach((c) => {
+    const rx = Math.random() * (width - 260) + 130;
+    const ry = Math.random() * (height - 260) + 130;
+    const n = new Node(rx, ry, c.text, c.type);
+    nodes.push(n);
+    nodeByName[c.text] = n;
 });
-for (let i = 0; i < nodes.length; i++) {
-    for (let j = i + 1; j < nodes.length; j++) {
-        const n1 = nodes[i], n2 = nodes[j];
-        let shouldLink = false;
-        if (n1.type === 'catalyst' && n2.type === 'reactant') shouldLink = true;
-        if (n1.type === 'reactant' && n2.type === 'product') shouldLink = true;
-        if (shouldLink && Math.random() < 0.32) {
-            links.push(new Link(n1, n2, Math.random() * 80 + 100));
-        }
-    }
-}
+// Organic, meaningful links between research concepts
+const conceptLinks = [
+    ['Biomass', 'Catalyst'], ['Biomass', '전기화학'], ['Biomass', 'H₂'],
+    ['Plastic', 'Recycle'], ['Plastic', 'POM'], ['Plastic', 'Catalyst'],
+    ['POM', 'Catalyst'], ['POM', '전기화학'], ['Catalyst', 'Photo'],
+    ['전기화학', 'H₂'], ['Photo', 'H₂'],
+    ['Catalyst', 'Recycle'], ['Recycle', '탄소중립'],
+    ['H₂', '탄소중립'], ['전기화학', '탄소중립'], ['Biomass', 'Plastic']
+];
+conceptLinks.forEach((pair) => {
+    const a = nodeByName[pair[0]], b = nodeByName[pair[1]];
+    if (a && b) links.push(new Link(a, b, Math.random() * 60 + 120));
+});
 
 function animate() {
     // Light gradient background (keeps page bright even where sections are transparent)
