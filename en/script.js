@@ -224,36 +224,51 @@ const publicationsDB = [
         journal: "Journal of Catalysis", year: "2018", volume: "367", pages: "212-220",
         type: "co", link: "https://doi.org/10.1016/j.jcat.2018.09.006"
     },
-    // ---- Patents ----
+    // ---- Patents and patent applications ----
     {
-        title: "Dechlorination of PVC using oxygen and utilization of PVC-derived chlorine through coupling reaction",
-        authors: "J. Ryu, S. Jun, <strong>H. Oh</strong>",
-        journal: "KR Patent", year: "2025", number: "10-2025-0025253", type: "patent"
+        title: "Photothermal Hydrogenolysis of Polyethylene Terephthalate (PET) Using a Silicon-Based Catalyst",
+        authors: "<strong>H. Oh</strong> et al.",
+        journal: "Korean Patent Application · Filed Jun. 11, 2026", year: "2026", number: "10-2026-0106650", type: "patent"
     },
     {
-        title: "Continuous Flow Lignin Depolymerization Using Microwave Irradiation",
+        title: "Continuous-Flow Lignin Depolymerization Using Microwave Irradiation",
         authors: "J. Ryu, I. Lee, <strong>H. Oh</strong>",
-        journal: "KR Patent", year: "2025", number: "10-2025-0023424", type: "patent"
+        journal: "Korean Patent Application · Filed Feb. 23, 2026", year: "2026", number: "10-2026-0033124", type: "patent"
     },
     {
-        title: "Low-Temperature Acidic PET Depolymerization Using DMSO and Particle Size Control",
+        title: "Dechlorination of Polyvinyl Chloride Using Oxygen and a Gas-Diffusion Electrode",
+        authors: "J. Ryu, S. Jun, <strong>H. Oh</strong>",
+        journal: "Korean Patent Application · Filed Aug. 18, 2025", year: "2025", number: "10-2025-0114313", type: "patent"
+    },
+    {
+        title: "Continuous-Flow Lignin Depolymerization Using Microwave Irradiation",
+        authors: "J. Ryu, I. Lee, <strong>H. Oh</strong>",
+        journal: "Korean Patent Application · Filed Feb. 24, 2025", year: "2025", number: "10-2025-0023424", type: "patent"
+    },
+    {
+        title: "Depolymerization Method of Polyethylene Terephthalate and Depolymerization System of Polyethylene Terephthalate",
         authors: "J. Ryu, <strong>H. Oh</strong>",
-        journal: "KR Patent", year: "2024", number: "10-2024-0024179", type: "patent"
+        journal: "Korean Patent Application · Filed May 8, 2024", year: "2024", number: "10-2024-0060342", type: "patent"
     },
     {
-        title: "High-Value Upcycling of PET via Aqueous Hydrolysis",
+        title: "Method for Depolymerizing Polyethylene Terephthalate and Its Application",
         authors: "J. Ryu, <strong>H. Oh</strong>",
-        journal: "KR Patent", year: "2022", number: "10-2022-0155674", type: "patent"
+        journal: "Korean Patent · Registered Sep. 30, 2024", year: "2022", number: "10-2713631 (App. 10-2022-0155674)", type: "patent"
     },
     {
-        title: "Continuous Lignin Depolymerization and Low-Voltage Hydrogen Production Using a Modular Microfluidic Reactor",
-        authors: "J. Ryu, <strong>H. Oh</strong>, S.-J. Yim, D.-P. Kim",
-        journal: "KR Patent", year: "2022", number: "10-2022-0085179", type: "patent"
+        title: "Integrated System for Continuous-Flow Lignin Decomposition and Low-Voltage Hydrogen Production",
+        authors: "J. Ryu, <strong>H. Oh</strong>, D.-P. Kim, S.-J. Yim",
+        journal: "Korean Patent · Registered Apr. 21, 2025", year: "2022", number: "10-2800138 (App. 10-2022-0085179)", type: "patent"
     },
     {
-        title: "Synthesis and Deposition of CoWO₄ Water-Splitting Catalysts from Cobalt Polyoxometalates",
-        authors: "J. Ryu, Y. Han, <strong>H. Oh</strong>, D. Jeon, C. Lee",
-        journal: "KR Patent", year: "2018", number: "10-2018-0074568", type: "patent"
+        title: "Method for Producing Hydrogen Using a Reduction of Phosphomolybdic Acid and System for Producing Hydrogen",
+        authors: "J. Ryu, <strong>H. Oh</strong>, Y. Han, Y. Choi, H. Kim",
+        journal: "Korean Patent Application · Abandoned after rejection", year: "2019", number: "10-2019-0174875", type: "patent"
+    },
+    {
+        title: "Highly Efficient Water-Oxidation Catalysts, Its Manufacturing Method and Photoelectrode",
+        authors: "J. Ryu, Y. Han, <strong>H. Oh</strong>, C. Lee, D. Jeon",
+        journal: "Korean Patent · Registered Aug. 7, 2020", year: "2018", number: "10-2144409 (App. 10-2018-0074568)", type: "patent"
     }
 ];
 
